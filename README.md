@@ -24,5 +24,11 @@ D:\path\to\game> D:\path\to\emscripten\emsdk\emsdk_env.bat
 D:\path\to\game> python3 build.py release -t web
 ```
 
+## Credits and References
+- Reference code for web exports: [karl-zylinksi/odin-raylib-web](https://github.com/karl-zylinski/odin-raylib-web)
+- Bat Texture: Made by bagzie on OpenGameArt.org - https://opengameart.org/content/bat-sprite
+- Brick Textures: Made by Raou on itch.io - https://raou.itch.io/dark-dun
+- UI Font: Alagard by Hewett Tsoi - https://www.dafont.com/alagard.font
+
 ## License
 MIT
